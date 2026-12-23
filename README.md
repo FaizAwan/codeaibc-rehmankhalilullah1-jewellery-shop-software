@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-jewellery-shop-software
-Jewellery-Shop-Software by Rehman Khalilullah
+# Jewellery-Shop-Software
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/jewellery-shop-software/
